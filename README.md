@@ -2,9 +2,9 @@
 
 [![make.fun · u-carbon-forge-the-router-confesses-f98f6b9e](https://make.fun/badge/u-carbon-forge-the-router-confesses-f98f6b9e.svg)](https://make.fun/bounty/u-carbon-forge-the-router-confesses-f98f6b9e)
 
-[![Rank](https://make.fun/badge/huydieu9296/the-router-confesses/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-router-confesses-f98f6b9e)
+[![Rank](https://make.fun/badge/u-carbon-forge-the-router-confesses-f98f6b9e/huydieu9296/the-router-confesses/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-router-confesses-f98f6b9e)
 
-[![Reward](https://make.fun/badge/huydieu9296/the-router-confesses/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-router-confesses-f98f6b9e)
+[![Reward](https://make.fun/badge/u-carbon-forge-the-router-confesses-f98f6b9e/huydieu9296/the-router-confesses/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-router-confesses-f98f6b9e)
 
 Entry for the [make.fun bounty "The Router Confesses"](https://make.fun/bounty/u-carbon-forge-the-router-confesses-f98f6b9e) — a one-line confession from the router itself, 124 characters, well under the 200-character limit.
 
